@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Learn about ALTOIR, a Cardiff-based art house presenting original paintings with care, context and distinction.">
+  <title>About ALTOIR — Our Story</title>
+  <link rel="stylesheet" href="site.css?v=homepage-footer-4">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <div class="announcement">Original works of art · Cardiff, Wales · International enquiries</div>
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="ALTOIR home"><span class="brand__mark"><img src="images/altoir-signature.svg" alt="" aria-hidden="true"></span><span class="brand__name">ALTOIR</span></a>
+    <div class="topbar-actions">
+      <button class="menu-toggle" id="openMenu" type="button" aria-label="Open page menu" aria-expanded="false" aria-controls="siteMenu" title="Menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path class="menu-line menu-line--top" d="M3 6h18"></path><path class="menu-line menu-line--middle" d="M3 12h18"></path><path class="menu-line menu-line--bottom" d="M3 18h18"></path></svg>
+      </button>
+      <button class="bag-button" id="openCart" aria-expanded="false">Enquiry bag (<span id="cartCount">0</span>)</button>
+      <button class="account-button" id="openAccount" type="button" aria-label="Sign up or log in" aria-expanded="false" title="Account">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"></circle><path d="M5 20c.5-3.5 3.2-5.5 7-5.5s6.5 2 7 5.5"></path></svg>
+      </button>
+    </div>
+  </header>
+  <main id="main-content">
+    <section class="page-intro">
+      <div class="page-intro__inner">
+        <div class="eyebrow">The ALTOIR perspective</div>
+        <h1>Not simply something to hang. Something to value.</h1>
+        <p>ALTOIR is a Cardiff-based art house presenting original paintings with the respect, context and distinction fine art deserves.</p>
+      </div>
+    </section>
+    <section class="section editorial-grid">
+      <div class="editorial-copy">
+        <div class="eyebrow">Our story</div>
+        <h2>Original works, considered with care.</h2>
+        <p>ALTOIR brings together paintings held and prepared in Pakistan with collectors and art lovers internationally. Our collection reflects a range of artistic languages and individual points of view.</p>
+        <p>Alongside works owned by ALTOIR, we collaborate with independent artists and celebrate the integrity of their practice. Each painting is approached as a singular work, not an ordinary retail object.</p>
+      </div>
+      <div class="editorial-image">
+        <img src="images/altoir-untitled-work-02.jpg" alt="Original figurative painting depicting a seated figure in red against a dark background">
+      </div>
+    </section>
+    <section class="section section--light">
+      <div class="eyebrow">The collector experience</div>
+      <h2 class="section__title">Thoughtful at every stage.</h2>
+      <div class="principles">
+        <article class="principle"><div class="principle__number">I.</div><h3>Respect for the work</h3><p>We aim to share accurate information about each painting, its medium, dimensions, artist and creation.</p></article>
+        <article class="principle"><div class="principle__number">II.</div><h3>Careful handling</h3><p>Original paintings deserve preparation and protective packaging suited to each individual work.</p></article>
+        <article class="principle"><div class="principle__number">III.</div><h3>Confidence in collecting</h3><p>Availability, authenticity, provenance where available, shipping and acquisition details are discussed directly.</p></article>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <span>© <span data-year>2026</span> ALTOIR · Cardiff, Wales</span>
+  </footer>
+  <dialog class="site-menu" id="siteMenu" aria-labelledby="siteMenuTitle">
+    <div class="site-menu__top">
+      <div><div class="eyebrow">ALTOIR · Cardiff, Wales</div><h2 id="siteMenuTitle" tabindex="-1">Explore</h2></div>
+      <button class="drawer__close" id="closeMenu" type="button" aria-label="Close page menu">×</button>
+    </div>
+    <nav class="site-menu__nav" aria-label="Page navigation">
+      <a class="site-menu__link" href="collection.html"><span class="site-menu__index">01</span>Collection<span class="site-menu__arrow" aria-hidden="true">↗</span></a>
+      <a class="site-menu__link" href="artists.html"><span class="site-menu__index">02</span>Artists<span class="site-menu__arrow" aria-hidden="true">↗</span></a>
+      <a class="site-menu__link" href="about.html" aria-current="page"><span class="site-menu__index">03</span>About<span class="site-menu__arrow" aria-hidden="true">↗</span></a>
+      <a class="site-menu__link" href="contact.html"><span class="site-menu__index">04</span>Contact<span class="site-menu__arrow" aria-hidden="true">↗</span></a>
+    </nav>
+    <div class="site-menu__foot">Original works of art · Cardiff, Wales</div>
+  </dialog>
+  <div class="overlay" id="overlay"></div>
+  <dialog class="account-dialog" id="accountDialog" aria-labelledby="accountTitle">
+    <div class="account-dialog__top">
+      <div><div class="eyebrow">Your ALTOIR account</div><h1 id="accountTitle" tabindex="-1">My account</h1></div>
+      <button class="drawer__close" id="closeAccount" type="button" aria-label="Close account dialog">×</button>
+    </div>
+    <div class="account-dialog__content">
+      <section class="account-section" aria-labelledby="signInTitle">
+        <h2 id="signInTitle">I already have an account</h2>
+        <form class="account-form" id="signInPanel">
+          <label for="signInEmail">Email address</label>
+          <input id="signInEmail" name="email" type="email" autocomplete="email" required>
+          <label for="signInPassword">Password</label>
+          <input id="signInPassword" name="password" type="password" autocomplete="current-password" required>
+          <button class="button" type="submit">Sign in</button>
+        </form>
+      </section>
+      <section class="account-section account-section--create" aria-labelledby="signUpTitle">
+        <header class="account-create__header">
+          <h2 id="signUpTitle">I don't have an account</h2>
+          <p>Make a personal space for your interest in original works and the artists behind them.</p>
+        </header>
+        <form class="account-form" id="signUpPanel">
+          <label for="signUpName">Name</label>
+          <input id="signUpName" name="name" type="text" autocomplete="name" required>
+          <label for="signUpEmail">Email address</label>
+          <input id="signUpEmail" name="email" type="email" autocomplete="email" required>
+          <label for="signUpPassword">Create a password</label>
+          <input id="signUpPassword" name="password" type="password" autocomplete="new-password" minlength="8" required>
+          <button class="button button--outline" type="submit">Create account</button>
+        </form>
+      </section>
+      <p class="account-feedback" id="accountFeedback" role="status" aria-live="polite"></p>
+    </div>
+  </dialog>
+  <aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" aria-hidden="true">
+    <div class="drawer__top"><h2 id="drawerTitle">Your enquiry bag</h2><button class="drawer__close" id="closeCart" aria-label="Close enquiry bag">×</button></div>
+    <div class="cart-items" id="cartItems"><p class="empty">Your enquiry bag is empty.</p></div>
+    <div><p class="checkout-note">This enquiry does not take payment or confirm availability. Acquisition details and shipping are shared personally.</p><a class="button drawer__send" id="sendEnquiry" href="mailto:art@altoir.com?subject=ALTOIR%20artwork%20enquiry">Enquire about selected works</a></div>
+  </aside>
+</body>
+</html>
